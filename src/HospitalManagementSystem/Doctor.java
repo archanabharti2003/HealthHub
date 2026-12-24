@@ -10,7 +10,7 @@ public class Doctor {
     private Connection connection;
 
     public Doctor(Connection connection){
-        this.connection = connection;
+        this.connection = connection; 
     }
 
     public void viewDoctors(){
@@ -34,7 +34,7 @@ public class Doctor {
             e.printStackTrace();
         }
     }
-
+// getdoctor
     public boolean getDoctorById(int id){
         String query = "SELECT * FROM doctors WHERE id = ?";
         try{
